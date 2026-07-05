@@ -1,0 +1,499 @@
+/* ===========================
+        MENU HERO
+=========================== */
+
+.menu-hero{
+
+height:55vh;
+
+background:
+linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+url("../images/menu-bg.jpg");
+
+background-size:cover;
+background-position:center;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+text-align:center;
+
+position:relative;
+
+}
+
+.menu-hero .hero-content{
+
+position:relative;
+z-index:2;
+
+}
+
+.menu-hero h1{
+
+font-size:60px;
+font-weight:800;
+color:#fff;
+margin-bottom:15px;
+
+}
+
+.menu-hero p{
+
+font-size:20px;
+color:#ddd;
+
+}
+
+/* ===========================
+        SEARCH
+=========================== */
+
+.search-section{
+
+padding:50px 8%;
+background:#111;
+
+}
+
+.search-box{
+
+max-width:650px;
+margin:auto;
+
+display:flex;
+align-items:center;
+
+background:#1a1a1a;
+
+border-radius:50px;
+
+padding:15px 25px;
+
+}
+
+.search-box i{
+
+color:#f7b500;
+font-size:20px;
+margin-right:15px;
+
+}
+
+.search-box input{
+
+width:100%;
+
+background:none;
+
+border:none;
+
+outline:none;
+
+font-size:18px;
+
+color:#fff;
+
+}
+
+/* ===========================
+        FILTER
+=========================== */
+
+.filter{
+
+padding:20px 8% 60px;
+
+display:flex;
+
+justify-content:center;
+
+gap:15px;
+
+flex-wrap:wrap;
+
+background:#111;
+
+}
+
+.filter button{
+
+padding:13px 28px;
+
+border:none;
+
+border-radius:40px;
+
+background:#1d1d1d;
+
+color:#fff;
+
+cursor:pointer;
+
+font-size:15px;
+
+transition:.3s;
+
+}
+
+.filter button:hover,
+.filter button.active{
+
+background:#f7b500;
+
+color:#111;
+
+}
+
+/* ===========================
+        MENU GRID
+=========================== */
+
+.menu-page{
+
+padding:100px 8%;
+
+background:#0b0b0b;
+
+}
+
+.menu-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+gap:35px;
+
+}
+/* ===========================
+        FOOD CARD
+=========================== */
+
+.food-card{
+
+background:#181818;
+
+border-radius:20px;
+
+overflow:hidden;
+
+transition:.35s;
+
+border:1px solid rgba(255,255,255,.08);
+
+}
+
+.food-card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:0 20px 40px rgba(247,181,0,.25);
+
+}
+
+.food-card img{
+
+width:100%;
+
+height:240px;
+
+object-fit:cover;
+
+transition:.5s;
+
+}
+
+.food-card:hover img{
+
+transform:scale(1.08);
+
+}
+
+.food-info{
+
+padding:25px;
+
+}
+
+.food-info h3{
+
+font-size:28px;
+
+margin-bottom:12px;
+
+color:#fff;
+
+}
+
+.food-info p{
+
+color:#bdbdbd;
+
+line-height:1.8;
+
+margin-bottom:25px;
+
+}
+
+.food-bottom{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+margin-bottom:20px;
+
+}
+
+.food-bottom span{
+
+font-size:28px;
+
+font-weight:700;
+
+color:#f7b500;
+
+}
+
+.stars{
+
+color:#FFD700;
+
+font-size:18px;
+
+letter-spacing:2px;
+
+}
+
+.food-card button{
+
+width:100%;
+
+padding:15px;
+
+border:none;
+
+border-radius:50px;
+
+background:#f7b500;
+
+color:#111;
+
+font-size:17px;
+
+font-weight:700;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.food-card button:hover{
+
+background:#fff;
+
+transform:translateY(-3px);
+
+}
+
+/* ===========================
+        HIDDEN
+=========================== */
+
+.food-card.hide{
+
+display:none;
+
+}
+/* ===========================
+        FOOTER
+=========================== */
+
+footer{
+
+background:#090909;
+
+padding:60px 8%;
+
+text-align:center;
+
+border-top:1px solid rgba(255,255,255,.08);
+
+}
+
+.footer-content h2{
+
+font-size:38px;
+
+color:#f7b500;
+
+margin-bottom:15px;
+
+}
+
+.footer-content p{
+
+color:#999;
+
+margin-top:10px;
+
+line-height:1.8;
+
+}
+
+/* ===========================
+        ANIMATIONS
+=========================== */
+
+.food-card{
+
+animation:fadeUp .7s ease;
+
+}
+
+@keyframes fadeUp{
+
+0%{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+/* ===========================
+        RESPONSIVE
+=========================== */
+
+@media(max-width:992px){
+
+.menu-hero h1{
+
+font-size:45px;
+
+}
+
+.menu-grid{
+
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+}
+
+}
+
+@media(max-width:768px){
+
+header{
+
+flex-direction:column;
+
+gap:15px;
+
+padding:20px;
+
+}
+
+nav ul{
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+gap:15px;
+
+}
+
+.menu-hero{
+
+height:40vh;
+
+}
+
+.menu-hero h1{
+
+font-size:34px;
+
+}
+
+.menu-hero p{
+
+font-size:16px;
+
+}
+
+.search-box{
+
+padding:12px 20px;
+
+}
+
+.search-box input{
+
+font-size:16px;
+
+}
+
+.filter{
+
+gap:10px;
+
+}
+
+.filter button{
+
+padding:10px 18px;
+
+font-size:14px;
+
+}
+
+.food-card img{
+
+height:200px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.menu-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.food-info h3{
+
+font-size:24px;
+
+}
+
+.food-bottom span{
+
+font-size:24px;
+
+}
+
+.food-card button{
+
+padding:14px;
+
+}
+
+}
